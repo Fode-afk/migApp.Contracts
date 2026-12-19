@@ -16,7 +16,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Protobuf Include="CartService/V1/CartService.proto" GrpcServices="Both" />
+    <Protobuf Include="Cart\V1\CartService.proto" GrpcServices="Both" />
   </ItemGroup>
 	
 </Project>

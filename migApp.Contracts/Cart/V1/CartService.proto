@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package cart.v1;
 
-option csharp_namespace = "CartService.Api.Grpc.V1.Protos";
+option csharp_namespace = "MigApp.Contracts.Cart.V1";
 
 service CartService {
 	rpc AddCartItem(AddCartItemRequest) returns (CartResponse);
