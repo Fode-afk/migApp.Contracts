@@ -1,0 +1,72 @@
+name: Contract Request
+description: Propose a new API contract or an extension to an existing one.
+title: "[CONTRACT] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to propose new Protocol Buffers messages, RPC methods, services, or API versions.
+
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request Type
+      options:
+        - New gRPC service
+        - New RPC method
+        - New message or enum
+        - Extend existing contract
+        - New API version
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: service
+    attributes:
+      label: Affected Service
+      placeholder: Cart, Catalog, Users
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What problem are you trying to solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Contract
+      description: Describe the proposed RPC methods, messages, fields, or enums.
+      placeholder: |
+        service ExampleService {
+          rpc GetExample(GetExampleRequest) returns (ExampleResponse);
+        }
+    validations:
+      required: true
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility Considerations
+      description: Does this require a breaking change or a new API version?
+    validations:
+      required: true
+
+  - type: textarea
+    id: affected_services
+    attributes:
+      label: Affected Consumers
+      description: Which services will use this contract?
+      placeholder: CartService, MigApp.Bff
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Add examples or relevant technical details.

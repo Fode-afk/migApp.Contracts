@@ -1,0 +1,63 @@
+name: Contract Bug Report
+description: Report an issue with an existing Protocol Buffers or gRPC contract.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report problems with existing API contracts. For security vulnerabilities, use the private reporting process described in SECURITY.md.
+
+  - type: input
+    id: contract
+    attributes:
+      label: Affected Contract
+      description: Which contract is affected?
+      placeholder: Cart/V1/CartService.proto
+    validations:
+      required: true
+
+  - type: input
+    id: api_version
+    attributes:
+      label: API Version
+      placeholder: v1
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Clearly describe the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should the contract define or generate?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What happens instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: affected_services
+    attributes:
+      label: Affected Services
+      description: Which services consume this contract?
+      placeholder: CartService, MigApp.Bff
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Add relevant details, code snippets, or screenshots.
